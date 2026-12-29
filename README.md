@@ -9,7 +9,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeswin-tobias-62771b288)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@jeswintobias)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)]([https://leetcode.com/](https://leetcode.com/u/jeswintobias_21/))
+[![LeetCode](https://img.shields.io/badge/LeetCode_385+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/jeswintobias_21/)
 
 </div>
 
@@ -34,6 +34,41 @@
 
 * **[secure-chat](https://github.com/jeswintobias/secure-chat)** — Spring Boot & Angular messaging platform with JWT auth, WebSocket delivery, group management, and encrypted/expiring flows.
 * **[merchant-risk-scoring](https://github.com/jeswintobias/merchant-risk-scoring)** — Post-onboarding merchant fraud detection and cost-sensitive risk scoring from transaction streams (`XGBoost`, `LightGBM`, `FastAPI`, `React`).
+* **[asbd-tetouan-power-analytics](https://github.com/jeswintobias/asbd-tetouan-power-analytics)** — Large-scale PySpark clustering and association-rule mining on power consumption data.
+* **In Progress (Private):** A MiniC compiler, an LLM-assisted compiler optimization pipeline targeting register-pressure heuristics, and a small OS kernel.
+
+</details>
+
+---
+
+### Experience & Milestones
+
+* **Software Development Intern · Gensoft Corp** — Engineered full-stack e-commerce taxation and promo-validation pipelines (`Angular`, `TypeScript`, `C#`, `MS SQL`).
+* **Intern Trainee · ISRO Propulsion Complex (IPRC), Mahendragiri** — Trained on propulsion data acquisition (`PTS/ATS`) and control systems (`TCTI/MACC`) for PSLV/LVM3 (*Excellent* rating).
+* **Selected & Ranked:** Amazon ML Summer School '26 · Top 60 / 4,000 teams, GE HealthCare Precision Care Challenge '26 (*StegaGuard*) · National Semi-Finalist, Flipkart GRiD 8.0.
+
+---
+
+### Stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,py,java,ts,cs,pytorch,spring,fastapi,angular,react,postgres,docker,linux&perline=13" alt="Tech Stack" />
+  </a>
+</p>
+
+---
+
+### GitHub & Writing
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeswintobias&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeswintobias&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" />
+</div>
+
+<p align="center">
+  I write technical deep-dives on systems, compiler heuristics, and applied ML on <a href="https://medium.com/@jeswintobias"><b>Medium</b></a>.
+</p>
 * **[asbd-tetouan-power-analytics](https://github.com/jeswintobias/asbd-tetouan-power-analytics)** — Large-scale PySpark clustering and association-rule mining on power consumption data.
 * **In Progress (Private):** A MiniC compiler, an LLM-assisted compiler optimization pipeline targeting register-pressure heuristics, and a small OS kernel.
 

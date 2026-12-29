@@ -61,11 +61,6 @@
 
 ### GitHub & Writing
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeswintobias&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeswintobias&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" />
-</div>
-
 <p align="center">
   I write technical deep-dives on systems, compiler heuristics, and applied ML on <a href="https://medium.com/@jeswintobias"><b>Medium</b></a>.
 </p>

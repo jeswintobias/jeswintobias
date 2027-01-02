@@ -57,40 +57,7 @@
   </a>
 </p>
 
----
 
-### GitHub & Writing
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeswintobias&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeswintobias&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" />
-</div>
-
-<p align="center">
-  I write technical deep-dives on systems, compiler heuristics, and applied ML on <a href="https://medium.com/@jeswintobias"><b>Medium</b></a>.
-</p>
-* **[asbd-tetouan-power-analytics](https://github.com/jeswintobias/asbd-tetouan-power-analytics)** — Large-scale PySpark clustering and association-rule mining on power consumption data.
-* **In Progress (Private):** A MiniC compiler, an LLM-assisted compiler optimization pipeline targeting register-pressure heuristics, and a small OS kernel.
-
-</details>
-
----
-
-### Experience & Milestones
-
-* **Software Development Intern · Gensoft Corp** — Engineered full-stack e-commerce taxation and promo-validation pipelines (`Angular`, `TypeScript`, `C#`, `MS SQL`).
-* **Intern Trainee · ISRO Propulsion Complex (IPRC), Mahendragiri** — Trained on propulsion data acquisition (`PTS/ATS`) and control systems (`TCTI/MACC`) for PSLV/LVM3 (*Excellent* rating).
-* **Selected & Ranked:** Amazon ML Summer School '26 · Top 60 / 4,000 teams, GE HealthCare Precision Care Challenge '26 (*StegaGuard*) · National Semi-Finalist, Flipkart GRiD 8.0.
-
----
-
-### Stack
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,py,java,ts,cs,pytorch,spring,fastapi,angular,react,postgres,docker,linux&perline=13" alt="Tech Stack" />
-  </a>
-</p>
 
 ---
 
